@@ -1,0 +1,5 @@
+name: passgen
+version: "0.1"
+encryption: bcrypt
+level: strong
+lenght: 12
